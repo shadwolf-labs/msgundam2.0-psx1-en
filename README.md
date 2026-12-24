@@ -3,6 +3,8 @@
 An English fan translation of *Kidou Senshi Gundam Version 2.0* (機動戦士ガンダム Ver.2.0, Bandai, 1996) for the Sony
 PlayStation, by **shadwolf-labs**. Both editions are supported: the normal edition and the Limited Edition.
 
+**Also known as:** Kidou Senshi Gundam Ver. 2.0. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
